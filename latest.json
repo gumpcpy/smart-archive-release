@@ -5,6 +5,6 @@
   "tarball": "smart-archive-v0.2.3.tar.gz",
   "sha256": "ba68cc275745eca971ff5b47d0e61c0ffab6ffb113ff9f5feb7fbd103bdd20b6",
   "sizeBytes": 223952,
-  "downloadUrl": "https://github.com/gumpcpy/smart-archive-release/releases/download/v0.2.3/smart-archive-v0.2.3.tar.gz",
+  "downloadUrl": "https://raw.githubusercontent.com/gumpcpy/smart-archive-release/main/dist/smart-archive-v0.2.3.tar.gz",
   "notes": "客戶更新請下載 tarball；源碼倉保持 private。"
 }
