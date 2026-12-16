@@ -1,10 +1,10 @@
 {
   "name": "smart-archive",
-  "version": "v0.2.7",
-  "releasedAt": "2026-09-14T06:51:52Z",
-  "tarball": "smart-archive-v0.2.7.tar.gz",
-  "sha256": "69bb13ebf9999b7413fc178b7f99762ee3a73382be53fe95b05cabe019137b04",
-  "sizeBytes": 307784,
-  "downloadUrl": "https://raw.githubusercontent.com/gumpcpy/smart-archive-release/main/dist/smart-archive-v0.2.7.tar.gz",
+  "version": "v0.2.8",
+  "releasedAt": "2026-12-16T14:32:52Z",
+  "tarball": "smart-archive-v0.2.8.tar.gz",
+  "sha256": "5d3dd6d91d1b9ae4e413d6b68a240ed54eeb3122d5a5edef2ab80e1717dd697e",
+  "sizeBytes": 329134,
+  "downloadUrl": "https://raw.githubusercontent.com/gumpcpy/smart-archive-release/main/dist/smart-archive-v0.2.8.tar.gz",
   "notes": "客戶更新請下載 tarball；源碼倉保持 private。"
 }
